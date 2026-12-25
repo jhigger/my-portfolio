@@ -41,5 +41,12 @@
   },
   "ct3aMetadata": {
     "initVersion": "7.14.0"
+  },
+  "pnpm": {
+    "overrides": {
+      "minimatch@9": "^11.0.8",
+      "next>postcss": "^8.5.33",
+      "postcss-selector-parser@6": "^6.1.6"
+    }
   }
 }
